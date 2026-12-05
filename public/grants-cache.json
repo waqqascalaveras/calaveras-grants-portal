@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-12-05T06:13:59.320105Z",
+  "fetchedAt": "2026-12-05T18:09:44.112923Z",
   "success": true,
   "grants": [
+    {
+      "Title": "Special Education Parent Action Network (SEPAN) Grant",
+      "GrantTitle": "Special Education Parent Action Network (SEPAN) Grant",
+      "Description": "The Special Education Parent Action Network (SEPAN) Appropriation  The Budget Act of 2026 provides $2,400,000 to SCDD \u201cfor the creation of a Special Education Parent Action Network to provide parent leaders, pupil advocates, and other stakeholders with information and tools to effectively advocate on behalf of students in special education.\u201d (Chapter 248, Statutes 2026). These funds are available for encumbrance or expenditure until June 30, 2029. Statute also requires a report to the Legislature and the Governor by December 31, 2030. The report must describe activities, the number and geographic distribution of participants, outcomes achieved (including alignment with the California School Dashboard and State Performance Plan indicators), and recommendations for improving statewide special education advocacy and oversight.  SCDD will award one grant to one lead organization to build and operate the Special Education Parent Action Network (SEPAN) for three years. The lead organization may carry out the work with partner organizations (see Section 4.1).  SEPAN will be successful if, by the end of the grant, the following outcomes are achieved:  Capacity-building: parent leaders, pupil advocates, and other stakeholders from across California have received accurate, usable information and tools about special education advocacy and systems change.Advocacy: participants have used that information and those tools to advocate effectively for policy change on behalf of students in special education.Systems change: there is evidence of outcomes, including alignment with California School Dashboard and State Performance Plan indicators, recommendations for improving statewide special education advocacy and oversight, and systemic changes consistent with those recommendations.",
+      "AgencyName": "",
+      "Agency": "",
+      "Status": "active",
+      "ApplicationDeadline": "2027-02-01 23:59:00",
+      "PostedDate": "",
+      "EstAvailFunds": "$2,040,000.00",
+      "Categories": "Education; Health & Human Services",
+      "ApplicantType": "Nonprofit; Public Agency; Tribal Government",
+      "GrantInfoURL": "",
+      "PortalID": 195198,
+      "Source": "ca.gov"
+    },
     {
       "Title": "2027 Active Transportation Program",
       "GrantTitle": "2027 Active Transportation Program",
@@ -232,7 +248,7 @@
       "Description": "For the 2027 CNIP Expansion \u2013 WIC, WIC FMNP and SFMNP, CDFA is seeking project proposals from qualified entities to support nutrition incentive shoppers and/or to distribute nutrition incentives to shoppers using a) WIC fruit and vegetable benefits (also known as Cash Value Benefits or CVB), b) WIC FMNP, and/or c) SFMNP benefits to purchase California-grown fresh fruits and vegetables at authorized Certified Farmers\u2019 Markets. As of 2025, WIC, WIC FMNP and Senior FMNP benefits are distributed electronically to participating shoppers. WIC FMNP shoppers and SFMNP shoppers will also receive CNIP incentives directly on their cards. Applicants can propose projects that offer additional nutrition incentives and accompanying support.  Projects that reach low-access areas and low-income populations, particularly communities where a large proportion of the population is eligible for nutrition benefits (such as CalFresh, WIC, and SFMNP) and experiences high rates of diet-related diseases, will be prioritized.\u202f  CDFA reserves the right to fund a portion of the selected proposals, in whole or in part, without further competition.\u202f\u202f  This is a competitive process.\u00a0",
       "AgencyName": "",
       "Agency": "",
-      "Status": "active",
+      "Status": "closed",
       "ApplicationDeadline": "2026-12-04 17:00:00",
       "PostedDate": "",
       "EstAvailFunds": "$750,000.00",
@@ -41385,10 +41401,10 @@
       "Source": "federal"
     }
   ],
-  "totalCount": 2539,
+  "totalCount": 2540,
   "sources": {
     "ca": {
-      "count": 2040,
+      "count": 2041,
       "success": true
     },
     "federal": {
