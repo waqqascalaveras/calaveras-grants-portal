@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T18:09:44.112923Z",
+  "fetchedAt": "2026-12-06T06:14:42.695362Z",
   "success": true,
   "grants": [
     {
@@ -41282,23 +41282,6 @@
       "Source": "federal"
     },
     {
-      "Title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-      "GrantTitle": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-      "Description": "",
-      "AgencyName": "",
-      "Agency": "",
-      "OpportunityNumber": "PAR-25-020",
-      "Status": "posted",
-      "ApplicationDeadline": "12/05/2026",
-      "PostedDate": "10/02/2024",
-      "EstAvailFunds": "N/A",
-      "AwardCeiling": 0,
-      "AwardFloor": 0,
-      "OpportunityID": "356620",
-      "GrantInfoURL": "https://www.grants.gov/search-results-detail/356620",
-      "Source": "federal"
-    },
-    {
       "Title": "Providers Clinical Support System &ndash; Universities",
       "GrantTitle": "Providers Clinical Support System &ndash; Universities",
       "Description": "",
@@ -41401,14 +41384,14 @@
       "Source": "federal"
     }
   ],
-  "totalCount": 2540,
+  "totalCount": 2539,
   "sources": {
     "ca": {
       "count": 2041,
       "success": true
     },
     "federal": {
-      "count": 775,
+      "count": 774,
       "success": true
     }
   },
